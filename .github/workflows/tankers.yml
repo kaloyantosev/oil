@@ -3,8 +3,6 @@ name: Tanker snapshot
 # Once a day: listen to AISStream for 20 minutes and save every tanker heard.
 # Needs the AISSTREAM_API_KEY repository secret (free key from https://aisstream.io).
 on:
-  schedule:
-    - cron: '40 5 * * *'
   workflow_dispatch:
 
 permissions:
